@@ -1,0 +1,26 @@
+{
+    "module name": "media pump",
+    "module type": "dual peristaltic pump",
+    "param": {
+      "motor 1A": {
+        "speed": 1.0,
+        "flow rate": 1.52,
+        "dir": "IN"
+      },
+      "motor 1B": {
+        "speed": 1.0,
+        "flow rate": 1.52,
+        "dir": "OUT"
+      },
+      "motor 2A": {
+        "speed": 1.0,
+        "flow rate": 1.52,
+        "dir": "IN"
+      },
+      "motor 2B": {
+        "speed": 1.0,
+        "flow rate": 1.52,
+        "dir": "OUT"
+      }
+    }
+  }

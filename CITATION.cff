@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or hardware, please cite it as below."
+title: "Machine Agency Bioreactor: a modular toolkit for developing custom bioreactors"
+authors:
+  - family-names: Luo
+    given-names: Danli
+    affiliation: "University of Washington, Machine Agency"
+license: CC-BY-4.0
+repository-code: "https://github.com/machineagency/bioreactor"
+version: "1.0.0"
+date-released: "2026-12-18"
+keywords:
+  - bioreactor
+  - laboratory automation
+  - open hardware
+  - CircuitPython
+  - ESP32
